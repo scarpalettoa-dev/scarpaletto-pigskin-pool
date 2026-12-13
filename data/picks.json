@@ -2009,7 +2009,7 @@
             "spread": "7",
             "pick": "A",
             "scoreA": "17",
-            "scoreB": "3",
+            "scoreB": "35",
             "predA": "",
             "predB": ""
           }
@@ -2019,7 +2019,7 @@
         "Logan": false,
         "Dragana": false,
         "Carolee": false,
-        "Phil": false
+        "Phil": true
       },
       "changesUsed": {
         "Logan": 0,
