@@ -644,8 +644,8 @@
             "favored": "B",
             "spread": "1.5",
             "pick": "A",
-            "scoreA": "",
-            "scoreB": "",
+            "scoreA": "12",
+            "scoreB": "1",
             "predA": "",
             "predB": ""
           },
