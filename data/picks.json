@@ -1904,7 +1904,7 @@
             "spread": "16.5",
             "pick": "A",
             "scoreA": "10",
-            "scoreB": "41",
+            "scoreB": "",
             "predA": "",
             "predB": ""
           }
@@ -2016,7 +2016,7 @@
         ]
       },
       "locked": {
-        "Logan": false,
+        "Logan": true,
         "Dragana": false,
         "Carolee": false,
         "Phil": true
